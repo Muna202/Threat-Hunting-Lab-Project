@@ -1,0 +1,45 @@
+Threat Hunting Lab- VirusTotal & OSINT Markdown
+
+Executive summary:
+Investigated three suspicious indicators using VirusTotal and OSINT to identify malicious infrastructure and malware samples. findings confirm association with known malware families and malicious network activity.
+
+Tools used:
+VirusTotal
+OSINT
+
+File hash: 44d88612fea8a8f36de82e1278abb02f
+Domain: avsvmcloud[.]com
+IP address: 185.220.101.182
+
+Findings:
+
+FILE HASH- 44d88612fea8a8f36de82e1278abb02f
+
+Detection:67/69 engines flagged
+Malware type: Trojan/virus
+Threat level: low-1
+used by: Antivirus/Endpoint security vendors (McAfee, Kasperskey) to verify that their scanners, alert systems and alert systems are functioning correctly, as well as malware analysis researchers and system administrators
+
+DOMAIN- avsvmcloud[.]com
+
+Detection: 15/94
+Associated threats: malicious sites and malware hosting
+
+IP ADDRESS: 185.220.101.182
+
+Detection: 14/94
+Reputation: malicious- medium 2
+Observed activity: botnet
+Threat context: APT infrastructure
+Location of hosting: Germany, Europe
+
+Threat Assessment: Potential impact includes data exfiltration, unuathorized access, malware delivery 
+
+Recommendations:
+- Continue montitoring for similar indicators
+- Establish user awareness
+- Endpoint protection updates
+- Block IOCs at firewall, DNS, and SIEM
+
+
+
